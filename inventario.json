@@ -1,0 +1,14 @@
+[
+    {
+        "id": "1",
+        "nombre": "cuaderno",
+        "cantidad": 5,
+        "precio": 2.0
+    },
+    {
+        "id": "2",
+        "nombre": "borrador",
+        "cantidad": 10,
+        "precio": 1.0
+    }
+]
