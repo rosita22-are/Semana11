@@ -1,5 +1,5 @@
 # Documentación del Sistema
-1️⃣ Uso de Colecciones para la Gestión del Inventario
+1️ Uso de Colecciones para la Gestión del Inventario
 
 El programa utiliza diferentes colecciones de Python para gestionar eficientemente los productos del inventario.
 
@@ -21,6 +21,7 @@ Ejemplo conceptual:
     "001": Producto(...),
     "002": Producto(...)
 }
+
 ¿Por qué se utilizó un diccionario?
 
 Se eligió un diccionario porque permite:
@@ -56,9 +57,10 @@ Cada producto se convierte en un diccionario antes de guardarse:
     "precio": 800
 }
 
+
 Esto permite que los datos puedan serializarse correctamente en formato JSON.
 
-2️⃣ Implementación del Almacenamiento en Archivos
+2️ Implementación del Almacenamiento en Archivos
 
 El sistema implementa almacenamiento persistente utilizando archivos en formato JSON, lo que permite conservar la información incluso después de cerrar el programa.
 
@@ -98,7 +100,7 @@ Se almacenan nuevamente en el diccionario del inventario.
 
 Este proceso se conoce como deserialización, ya que convierte los datos del archivo nuevamente en objetos del programa.
 
-3️⃣ Ventajas del Método Implementado
+3️ Ventajas del Método Implementado
 
 Permite persistencia de datos.
 
@@ -110,6 +112,6 @@ Mejora la eficiencia mediante el uso de diccionarios.
 
 Código modular y organizado mediante Programación Orientada a Objetos.
 
-🎯 Conclusión
+ Conclusión
 
 El sistema combina Programación Orientada a Objetos con el uso eficiente de colecciones (principalmente diccionarios y listas) para garantizar rapidez en las operaciones del inventario. Además, implementa almacenamiento persistente mediante archivos JSON, permitiendo que la información se conserve entre ejecuciones del programa.
